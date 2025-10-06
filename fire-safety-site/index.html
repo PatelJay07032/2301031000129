@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guardian Fire Safety | Extinguishers & Safety Services</title>
+  <meta name="description" content="Professional fire extinguisher supply, fitting, inspection and training for homes and businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+/* Base Styles */
+:root {
+  --bg: #0b0b0d;
+  --surface: #121217;
+  --surface-alt: #171923;
+  --text: #e6e8ee;
+  --muted: #a6adbb;
+  --primary: #ff3b30;
+  --primary-700: #d93025;
+  --accent: #ffb703;
+  --ring: #ffb3ae33;
+  --card: #0f1014;
+  --border: #242634;
+  --success: #2ecc71;
+  --warning: #f1c40f;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+  background: linear-gradient(180deg, var(--bg), #0c0d11 120%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.section { padding: 64px 0; }
+.section.alt { background: linear-gradient(180deg, var(--surface), var(--surface-alt)); }
+.section-title {
+  font-size: 28px;
+  margin: 0 0 24px;
+}
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(12, 13, 17, 0.72);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 14px 0;
+}
+.logo {
+  font-weight: 800; letter-spacing: 0.2px; text-decoration: none; color: var(--text);
+}
+.logo span { color: var(--primary); }
+.nav { display: flex; gap: 18px; align-items: center; }
+.nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
+.nav a:hover { color: var(--text); }
+.hamburger { display: none; }
+
+/* Buttons */
+.btn { display: inline-flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-weight: 700; border: 1px solid transparent; }
+.btn--primary { background: var(--primary); color: white; box-shadow: 0 0 0 6px var(--ring); }
+.btn--primary:hover { background: var(--primary-700); }
+.btn--ghost { background: transparent; color: var(--text); border-color: #2a2d3a; }
+.btn--ghost:hover { background: #1a1c26; }
+
+/* Hero */
+.hero { padding: 64px 0 24px; background: radial-gradient(1200px 400px at 20% -10%, #ff3b300f, transparent), radial-gradient(600px 400px at 90% -20%, #ffb70322, transparent); }
+.hero-inner { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+.hero h1 { font-size: 40px; line-height: 1.1; margin: 0 0 14px; }
+.hero p { color: var(--muted); margin: 0 0 16px; }
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin: 10px 0 14px; }
+.trust-badges { display: flex; gap: 16px; padding: 0; margin: 0; list-style: none; color: var(--muted); }
+.trust-badges li::before { content: '✓'; color: var(--success); margin-right: 6px; }
+
+/* Extinguisher art (CSS illustration) */
+.extinguisher-card { width: 240px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 16px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.03), 0 10px 24px rgba(0,0,0,0.35); }
+.extinguisher-head { position: relative; height: 56px; }
+.extinguisher-head .pin { position: absolute; left: 22px; top: 8px; width: 10px; height: 10px; background: gold; border-radius: 2px; box-shadow: 0 0 0 2px #332, 0 2px 0 rgba(0,0,0,0.2); }
+.extinguisher-head .handle { position: absolute; left: 10px; top: 14px; width: 80px; height: 10px; background: #444a56; border-radius: 6px; transform: rotate(-6deg); }
+.extinguisher-head .hose { position: absolute; right: -2px; top: 8px; width: 10px; height: 52px; background: #0d0f14; border-left: 6px solid #2b2f3b; border-radius: 10px; }
+.extinguisher-body { position: relative; height: 180px; background: linear-gradient(#ff3b30, #c6221a); border-radius: 12px; border: 1px solid #791713; box-shadow: inset 0 2px 0 rgba(255,255,255,0.25), inset 0 -6px 12px rgba(0,0,0,0.35); }
+.extinguisher-body .label { position: absolute; left: 16px; right: 16px; top: 22px; background: #fff; color: #222; padding: 10px; border-radius: 8px; font-weight: 700; text-align: center; }
+.extinguisher-body .seal { position: absolute; left: 50%; transform: translateX(-50%); bottom: 12px; width: 60px; height: 10px; background: #222; border-radius: 999px; }
+
+/* Highlights */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+
+/* Services */
+.service { background: var(--card); border: 1px dashed #323548; padding: 16px; border-radius: 12px; }
+.service h3 { margin-top: 0; }
+.service ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); }
+
+/* Certifications */
+.cert-list { display: flex; flex-wrap: wrap; gap: 12px 16px; padding: 0; list-style: none; color: var(--muted); }
+.cert-list li::before { content: '• '; color: var(--accent); }
+
+/* Process */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; counter-reset: step; list-style: none; padding: 0; }
+.steps li { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; color: var(--muted); position: relative; }
+.steps li::before { counter-increment: step; content: counter(step); position: absolute; inset: -10px auto auto -10px; background: var(--primary); color: white; width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center; font-weight: 800; box-shadow: 0 0 0 6px var(--ring); }
+
+/* Testimonials */
+.quote { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; color: var(--muted); }
+.quote p { color: var(--text); }
+
+/* Contact form */
+.quote-form { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+.form-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+label { display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
+input, select, textarea { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid #2a2d3a; background: #0b0d12; color: var(--text); outline: none; }
+input:focus, select:focus, textarea:focus { border-color: #3a3f54; box-shadow: 0 0 0 6px var(--ring); }
+.full { grid-column: 1 / -1; }
+.form-actions { display: flex; gap: 12px; align-items: center; margin-top: 8px; }
+.form-note { color: var(--muted); font-size: 12px; }
+.small { color: var(--muted); font-size: 12px; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--border); background: var(--surface); }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 0; }
+.footer-nav { display: flex; gap: 16px; }
+.footer-nav a { color: var(--muted); text-decoration: none; }
+.footer-nav a:hover { color: var(--text); }
+
+/* Responsive */
+@media (max-width: 960px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+  .steps { grid-template-columns: 1fr 1fr; }
+  .form-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media (max-width: 680px) {
+  .nav { display: none; position: absolute; right: 4%; top: 60px; background: #0c0d11; border: 1px solid var(--border); border-radius: 12px; padding: 12px; flex-direction: column; width: 240px; }
+  .hamburger { display: grid; gap: 4px; background: transparent; border: none; cursor: pointer; }
+  .hamburger span { width: 26px; height: 2px; background: var(--text); display: block; }
+  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Guardian<span>Fire</span></a>
+      <nav class="nav" id="nav">
+        <a href="services.html">Services</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="process.html">How We Work</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Fire Extinguishers, Fittings and Safety You Can Trust</h1>
+          <p>Installations, inspections, refills and training for homes, shops, offices and industrial sites. Fast response, compliant documentation, and honest pricing.</p>
+          <div class="hero-cta">
+            <a href="contact.html" class="btn btn--primary">Request a Site Visit</a>
+            <a href="services.html" class="btn btn--ghost">Explore Services</a>
+          </div>
+          <ul class="trust-badges">
+            <li>24/7 Callout</li>
+            <li>Certified Technicians</li>
+            <li>Compliant Reports</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <div class="extinguisher-card">
+            <div class="extinguisher-head">
+              <div class="pin"></div>
+              <div class="handle"></div>
+              <div class="hose"></div>
+            </div>
+            <div class="extinguisher-body">
+              <div class="label">ABC Dry Powder</div>
+              <div class="seal"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights">
+      <div class="container">
+        <div class="grid-3">
+          <div class="card">
+            <h3>Home & Apartment</h3>
+            <p>Compact units, kitchen-safe options, child-friendly training.</p>
+          </div>
+          <div class="card">
+            <h3>Business & Retail</h3>
+            <p>Full site surveys, signage, evacuation plans and staff briefings.</p>
+          </div>
+          <div class="card">
+            <h3>Industrial & Warehousing</h3>
+            <p>Foam/CO₂, dry chemical, inert gas systems and maintenance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="grid-3">
+          <div class="service">
+            <h3>Supply & Fitting</h3>
+            <ul>
+              <li>ABC, CO₂, Foam, Wet Chemical</li>
+              <li>Mounting, hose reels, cabinets</li>
+              <li>Commissioning & logbooks</li>
+            </ul>
+          </div>
+          <div class="service">
+            <h3>Inspection & Refill</h3>
+            <ul>
+              <li>Monthly/annual checks</li>
+              <li>Hydrotesting & refills</li>
+              <li>Compliance documentation</li>
+            </ul>
+          </div>
+          <div class="service">
+            <h3>Training & Evac Plans</h3>
+            <ul>
+              <li>Staff training sessions</li>
+              <li>Signage and muster points</li>
+              <li>Drills and reporting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <ul class="cert-list">
+          <li>ISO 9001 QMS</li>
+          <li>Local Fire Authority Approved</li>
+          <li>Technicians Certified</li>
+          <li>Insured & Police-Vetted</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <h2 class="section-title">How We Work</h2>
+        <ol class="steps">
+          <li>Call or request a visit</li>
+          <li>On-site survey and advice</li>
+          <li>Install, certify, and handover</li>
+          <li>Scheduled inspections and refills</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="grid-2">
+          <blockquote class="quote">
+            <p>“They fitted our office in one afternoon and trained our team. Smooth and professional.”</p>
+            <footer>— A. Khan, Office Manager</footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“Affordable, on time and gave us clear compliance paperwork. Highly recommended.”</p>
+            <footer>— R. Singh, Retail Owner</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Get a Quote</h2>
+        <form id="quote-form" class="quote-form" novalidate>
+          <div class="form-grid">
+            <label>
+              <span>Full name</span>
+              <input name="name" type="text" placeholder="Jane Doe" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Phone</span>
+              <input name="phone" type="tel" placeholder="+1 555 123 4567" required />
+            </label>
+            <label>
+              <span>Property type</span>
+              <select name="property" required>
+                <option value="">Select...</option>
+                <option>Home</option>
+                <option>Apartment</option>
+                <option>Retail</option>
+                <option>Office</option>
+                <option>Industrial</option>
+                <option>Warehouse</option>
+              </select>
+            </label>
+          </div>
+          <label class="full">
+            <span>Describe your needs</span>
+            <textarea name="message" rows="4" placeholder="Number of extinguishers, floor count, special risks (kitchen, electrical, flammable liquids)..."></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Send Request</button>
+            <p class="form-note">We usually reply within 2 hours on business days.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="logo">Guardian<span>Fire</span></div>
+        <p class="small">© <span id="year"></span> Guardian Fire Safety. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="services.html">Services</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="process.html">Process</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+(function () {
+  const nav = document.getElementById('nav');
+  const hamburger = document.getElementById('hamburger');
+  const yearEl = document.getElementById('year');
+
+  if (yearEl) yearEl.textContent = new Date().getFullYear().toString();
+
+  if (hamburger && nav) {
+    hamburger.addEventListener('click', () => {
+      const isOpen = nav.style.display === 'flex';
+      nav.style.display = isOpen ? 'none' : 'flex';
+      hamburger.setAttribute('aria-expanded', (!isOpen).toString());
+    });
+
+    // Close menu on nav link click (mobile)
+    nav.querySelectorAll('a').forEach((a) => {
+      a.addEventListener('click', () => {
+        if (window.innerWidth <= 680) {
+          nav.style.display = 'none';
+          hamburger.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    // Reset display on resize
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 680) nav.style.display = 'flex';
+      else nav.style.display = 'none';
+    });
+  }
+
+  // Simple client-side validation for quote form
+  const form = document.getElementById('quote-form');
+  if (!form) return;
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const data = new FormData(form);
+    const required = ['name', 'email', 'phone', 'property'];
+    const missing = required.filter((k) => !String(data.get(k) || '').trim());
+
+    if (missing.length) {
+      alert('Please fill all required fields.');
+      return;
+    }
+
+    // Demo: echo in console; integrate with backend/email later
+    const payload = Object.fromEntries(data.entries());
+    console.log('Quote request submitted:', payload);
+    alert('Thanks! We will contact you shortly.');
+    form.reset();
+  });
+})();
+  </script>
+</body>
+</html>
