@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guardian Fire Safety | Contact</title>
+  <meta name="description" content="Request a quote for fire extinguishers, fittings, inspections and training." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+:root { --bg:#0b0b0d; --surface:#121217; --surface-alt:#171923; --text:#e6e8ee; --muted:#a6adbb; --primary:#ff3b30; --primary-700:#d93025; --accent:#ffb703; --ring:#ffb3ae33; --card:#0f1014; --border:#242634; }
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol';background:linear-gradient(180deg,var(--bg),#0c0d11 120%);color:var(--text);-webkit-font-smoothing:antialiased}
+.container{width:min(1120px,92%);margin:0 auto}.section{padding:64px 0}.section-title{font-size:28px;margin:0 0 24px}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(12,13,17,.72);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}.logo{font-weight:800;letter-spacing:.2px;text-decoration:none;color:var(--text)}.logo span{color:var(--primary)}.nav{display:flex;gap:18px;align-items:center}.nav a{color:var(--muted);text-decoration:none;font-weight:500}.nav a:hover{color:var(--text)}.hamburger{display:none}
+.quote-form{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}.form-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}label{display:grid;gap:6px;font-size:14px;color:var(--muted)}input,select,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a2d3a;background:#0b0d12;color:var(--text);outline:none}input:focus,select:focus,textarea:focus{border-color:#3a3f54;box-shadow:0 0 0 6px var(--ring)}.full{grid-column:1 / -1}.form-actions{display:flex;gap:12px;align-items:center;margin-top:8px}.form-note{color:var(--muted);font-size:12px}
+.site-footer{border-top:1px solid var(--border);background:var(--surface)}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0}.footer-nav{display:flex;gap:16px}.footer-nav a{color:var(--muted);text-decoration:none}.footer-nav a:hover{color:var(--text)}
+@media(max-width:960px){.form-grid{grid-template-columns:1fr 1fr 1fr}}@media(max-width:680px){.nav{display:none;position:absolute;right:4%;top:60px;background:#0c0d11;border:1px solid var(--border);border-radius:12px;padding:12px;flex-direction:column;width:240px}.hamburger{display:grid;gap:4px;background:transparent;border:none;cursor:pointer}.hamburger span{width:26px;height:2px;background:var(--text);display:block}.form-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Guardian<span>Fire</span></a>
+      <nav class="nav" id="nav">
+        <a href="services.html">Services</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="process.html">How We Work</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Get a Quote</h1>
+        <form id="quote-form" class="quote-form" novalidate>
+          <div class="form-grid">
+            <label>
+              <span>Full name</span>
+              <input name="name" type="text" placeholder="Jane Doe" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Phone</span>
+              <input name="phone" type="tel" placeholder="+1 555 123 4567" required />
+            </label>
+            <label>
+              <span>Property type</span>
+              <select name="property" required>
+                <option value="">Select...</option>
+                <option>Home</option>
+                <option>Apartment</option>
+                <option>Retail</option>
+                <option>Office</option>
+                <option>Industrial</option>
+                <option>Warehouse</option>
+              </select>
+            </label>
+          </div>
+          <label class="full">
+            <span>Describe your needs</span>
+            <textarea name="message" rows="4" placeholder="Number of extinguishers, floor count, special risks (kitchen, electrical, flammable liquids)..."></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Send Request</button>
+            <p class="form-note">We usually reply within 2 hours on business days.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="logo">Guardian<span>Fire</span></div>
+        <p class="small">© <span id="year"></span> Guardian Fire Safety. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="services.html">Services</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="process.html">Process</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+(function(){
+  const nav=document.getElementById('nav');
+  const hamburger=document.getElementById('hamburger');
+  const yearEl=document.getElementById('year');
+  if(yearEl) yearEl.textContent=new Date().getFullYear().toString();
+  if(hamburger&&nav){
+    hamburger.addEventListener('click',()=>{
+      const isOpen=nav.style.display==='flex';
+      nav.style.display=isOpen?'none':'flex';
+      hamburger.setAttribute('aria-expanded',(!isOpen).toString());
+    });
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{ if(window.innerWidth<=680){ nav.style.display='none'; hamburger.setAttribute('aria-expanded','false'); }}));
+    window.addEventListener('resize',()=>{ if(window.innerWidth>680) nav.style.display='flex'; else nav.style.display='none'; });
+  }
+
+  // Simple client-side validation for quote form
+  const form=document.getElementById('quote-form');
+  if(!form) return;
+  form.addEventListener('submit',(e)=>{
+    e.preventDefault();
+    const data=new FormData(form);
+    const required=['name','email','phone','property'];
+    const missing=required.filter(k=>!String(data.get(k)||'').trim());
+    if(missing.length){ alert('Please fill all required fields.'); return; }
+    const payload=Object.fromEntries(data.entries());
+    console.log('Quote request submitted:',payload);
+    alert('Thanks! We will contact you shortly.');
+    form.reset();
+  });
+})();
+  </script>
+</body>
+</html>

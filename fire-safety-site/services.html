@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guardian Fire Safety | Services</title>
+  <meta name="description" content="Supply, fitting, inspections, refills and training for fire safety." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+:root { --bg:#0b0b0d; --surface:#121217; --surface-alt:#171923; --text:#e6e8ee; --muted:#a6adbb; --primary:#ff3b30; --primary-700:#d93025; --accent:#ffb703; --ring:#ffb3ae33; --card:#0f1014; --border:#242634; --success:#2ecc71; }
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol';background:linear-gradient(180deg,var(--bg),#0c0d11 120%);color:var(--text);-webkit-font-smoothing:antialiased}
+.container{width:min(1120px,92%);margin:0 auto}.section{padding:64px 0}.section.alt{background:linear-gradient(180deg,var(--surface),var(--surface-alt))}.section-title{font-size:28px;margin:0 0 24px}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(12,13,17,.72);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}.logo{font-weight:800;letter-spacing:.2px;text-decoration:none;color:var(--text)}.logo span{color:var(--primary)}.nav{display:flex;gap:18px;align-items:center}.nav a{color:var(--muted);text-decoration:none;font-weight:500}.nav a:hover{color:var(--text)}.hamburger{display:none}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;border:1px solid transparent}.btn--primary{background:var(--primary);color:#fff;box-shadow:0 0 0 6px var(--ring)}.btn--primary:hover{background:var(--primary-700)}.btn--ghost{background:transparent;color:var(--text);border-color:#2a2d3a}.btn--ghost:hover{background:#1a1c26}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}.service{background:var(--card);border:1px dashed #323548;padding:16px;border-radius:12px}.service h3{margin-top:0}.service ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+.site-footer{border-top:1px solid var(--border);background:var(--surface)}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0}.footer-nav{display:flex;gap:16px}.footer-nav a{color:var(--muted);text-decoration:none}.footer-nav a:hover{color:var(--text)}
+@media(max-width:960px){.grid-3{grid-template-columns:1fr 1fr}}@media(max-width:680px){.nav{display:none;position:absolute;right:4%;top:60px;background:#0c0d11;border:1px solid var(--border);border-radius:12px;padding:12px;flex-direction:column;width:240px}.hamburger{display:grid;gap:4px;background:transparent;border:none;cursor:pointer}.hamburger span{width:26px;height:2px;background:var(--text);display:block}.grid-3{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Guardian<span>Fire</span></a>
+      <nav class="nav" id="nav">
+        <a href="services.html">Services</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="process.html">How We Work</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Services</h1>
+        <p class="small" style="color:var(--muted);margin-bottom:16px">Supply & fitting, periodic inspections, refills, and staff training across homes, retail, offices and industrial sites.</p>
+        <div class="grid-3">
+          <div class="service">
+            <h3>Supply & Fitting</h3>
+            <ul>
+              <li>ABC, CO₂, Foam, Wet Chemical</li>
+              <li>Mounting, hose reels, cabinets</li>
+              <li>Commissioning & logbooks</li>
+            </ul>
+          </div>
+          <div class="service">
+            <h3>Inspection & Refill</h3>
+            <ul>
+              <li>Monthly/annual checks</li>
+              <li>Hydrotesting & refills</li>
+              <li>Compliance documentation</li>
+            </ul>
+          </div>
+          <div class="service">
+            <h3>Training & Evac Plans</h3>
+            <ul>
+              <li>Staff training sessions</li>
+              <li>Signage and muster points</li>
+              <li>Drills and reporting</li>
+            </ul>
+          </div>
+        </div>
+        <div style="margin-top:16px">
+          <a class="btn btn--ghost" href="contact.html">Request a site visit</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="logo">Guardian<span>Fire</span></div>
+        <p class="small">© <span id="year"></span> Guardian Fire Safety. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="services.html">Services</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="process.html">Process</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+(function(){
+  const nav=document.getElementById('nav');
+  const hamburger=document.getElementById('hamburger');
+  const yearEl=document.getElementById('year');
+  if(yearEl) yearEl.textContent=new Date().getFullYear().toString();
+  if(hamburger&&nav){
+    hamburger.addEventListener('click',()=>{
+      const isOpen=nav.style.display==='flex';
+      nav.style.display=isOpen?'none':'flex';
+      hamburger.setAttribute('aria-expanded',(!isOpen).toString());
+    });
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{ if(window.innerWidth<=680){ nav.style.display='none'; hamburger.setAttribute('aria-expanded','false'); }}));
+    window.addEventListener('resize',()=>{ if(window.innerWidth>680) nav.style.display='flex'; else nav.style.display='none'; });
+  }
+})();
+  </script>
+</body>
+</html>
